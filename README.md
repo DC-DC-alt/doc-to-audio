@@ -25,7 +25,7 @@ WorkBuddy 会自动加载 SKILL.md 并调度脚本执行。
 ### 作为独立 CLI（任意环境）
 
 ```bash
-git clone https://github.com/DC-DC-alt/code_to_code.git
+git clone https://github.com/DC-DC-alt/doc-to-audio.git
 cd doc-to-audio
 
 # 统一用 python -m pip，避免多 Python 环境装错位置
